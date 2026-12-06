@@ -6,20 +6,39 @@
   <title>Support · Guru Arena</title>
   <meta name="description" content="Guru Arena support: contact, purchase restoration, saves, offline play, and frequently asked questions.">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
+  <a class="skip-link" href="#main">
+    <span data-lang-label="en">Skip to content</span>
+    <span data-lang-label="zh" hidden>跳至內容</span>
+    <span data-lang-label="ja" hidden>本文へ</span>
+  </a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
       <a class="brand" href="index.html">
         <img src="icon.png" alt="Guru Arena app icon">
         <span>Guru Arena</span>
       </a>
       <div class="header-right">
-        <nav class="nav">
-          <a href="index.html">Home</a>
-          <a href="support.html" aria-current="page">Support</a>
-          <a href="privacy.html">Privacy</a>
+        <nav class="nav" aria-label="Main">
+          <a href="index.html">
+            <span data-lang-label="en">Home</span>
+            <span data-lang-label="zh" hidden>首頁</span>
+            <span data-lang-label="ja" hidden>ホーム</span>
+          </a>
+          <a href="support.html" aria-current="page">
+            <span data-lang-label="en">Support</span>
+            <span data-lang-label="zh" hidden>支援</span>
+            <span data-lang-label="ja" hidden>サポート</span>
+          </a>
+          <a href="privacy.html">
+            <span data-lang-label="en">Privacy</span>
+            <span data-lang-label="zh" hidden>隱私權</span>
+            <span data-lang-label="ja" hidden>プライバシー</span>
+          </a>
         </nav>
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
@@ -28,79 +47,91 @@
         </div>
       </div>
     </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
   </header>
 
-  <main class="wrap">
+  <main id="main" class="wrap">
     <!-- English -->
     <div data-lang-block="en">
-      <div class="page-head">
+      <div class="page-hero">
+        <p class="eyebrow"><span class="live-dot"></span>Support</p>
         <h1>Support</h1>
-        <p>Questions, bug reports, or feedback about the game—email us directly.</p>
+        <p class="lede">Questions, bug reports, or feedback about the game—email us directly.</p>
       </div>
     </div>
 
     <!-- 繁體中文 -->
     <div data-lang-block="zh" hidden>
-      <div class="page-head">
+      <div class="page-hero">
+        <p class="eyebrow"><span class="live-dot"></span>技術支援</p>
         <h1>技術支援</h1>
-        <p>遇到問題、想回報錯誤，或對遊戲機制有疑問，都可以直接寫信給我們。</p>
+        <p class="lede">遇到問題、想回報錯誤，或對遊戲機制有疑問，都可以直接寫信給我們。</p>
       </div>
     </div>
 
     <!-- 日本語 -->
     <div data-lang-block="ja" hidden>
-      <div class="page-head">
+      <div class="page-hero">
+        <p class="eyebrow"><span class="live-dot"></span>サポート</p>
         <h1>サポート</h1>
-        <p>ご不明な点、不具合の報告、ゲームに関するご意見は、メールでお気軽にご連絡ください。</p>
+        <p class="lede">ご不明な点、不具合の報告、ゲームに関するご意見は、メールでお気軽にご連絡ください。</p>
       </div>
     </div>
 
-    <section class="panel contact">
-      <h2>
-        <span data-lang-label="en">Contact us</span>
-        <span data-lang-label="zh" hidden>聯絡我們</span>
-        <span data-lang-label="ja" hidden>お問い合わせ</span>
-      </h2>
-      <p>
-        <span data-lang-label="en">We usually reply within two business days. Including your device model and iOS version helps us track down the issue faster.</span>
-        <span data-lang-label="zh" hidden>我們通常會在 2 個工作日內回覆。寫信時附上你的裝置型號與 iOS 版本，能幫助我們更快定位問題。</span>
-        <span data-lang-label="ja" hidden>通常2営業日以内に返信します。端末モデルとiOSバージョンを添えていただくと、問題の特定が早くなります。</span>
-      </p>
-      <!-- TODO: 把下面這處郵箱改成你自己的真實郵箱（另一處在 privacy.html） -->
-      <a class="mail" href="mailto:zhoufan97@qq.com">zhoufan97@qq.com</a>
+    <section class="card contact-card" data-reveal>
+      <div>
+        <h2>
+          <span data-lang-label="en">Contact us</span>
+          <span data-lang-label="zh" hidden>聯絡我們</span>
+          <span data-lang-label="ja" hidden>お問い合わせ</span>
+        </h2>
+        <p>
+          <span data-lang-label="en">We usually reply within two business days. Including your device model and iOS version helps us track down the issue faster.</span>
+          <span data-lang-label="zh" hidden>我們通常會在 2 個工作日內回覆。寫信時附上你的裝置型號與 iOS 版本，能幫助我們更快定位問題。</span>
+          <span data-lang-label="ja" hidden>通常2営業日以内に返信します。端末モデルとiOSバージョンを添えていただくと、問題の特定が早くなります。</span>
+        </p>
+      </div>
+      <div class="mail-actions">
+        <!-- TODO: 把郵箱改成你自己的真實郵箱（另一處在 privacy.html） -->
+        <a class="mail" href="mailto:zhoufan97@qq.com">zhoufan97@qq.com</a>
+        <button class="copy-btn" type="button" data-copy="zhoufan97@qq.com">Copy</button>
+      </div>
     </section>
 
     <!-- English FAQ -->
     <div data-lang-block="en">
-      <section class="block">
-        <h2>Frequently asked questions</h2>
-        <div class="panel">
-          <details>
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <p class="kicker">FAQ</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="card faq-item" data-reveal>
             <summary>How do I restore my purchase? Do I need to pay again on a new phone?</summary>
             <div class="answer">
               <p>No. Guru Arena is a one-time purchase with no in-app purchases. Sign in to the App Store with the Apple ID you used to buy it and download again—you will not be charged twice.</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>Where are my saves stored? Is there cloud sync?</summary>
             <div class="answer">
               <p>Saves are stored locally on your device. There is no cross-device cloud sync at this time. Note: <strong>deleting the app also deletes your saves</strong>; reinstalling cannot recover them.</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>Does the game require an internet connection?</summary>
             <div class="answer">
               <p>No. All fundamental data ships with the app, and the full game is playable offline.</p>
               <p>Leaderboards and achievements use Apple Game Center. Signing in to Game Center requires a network connection; when you are offline, scores are queued locally and submitted later. Single-player play is unaffected.</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>Which languages and devices are supported?</summary>
             <div class="answer">
               <p>English, Traditional Chinese, and Japanese. Guru Arena is designed for iPhone and requires iOS 17 or later.</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>I'm seeing a crash, stutter, or display issue. What should I include?</summary>
             <div class="answer">
               <p>Please email us with the following:</p>
@@ -114,13 +145,13 @@
               </ul>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>How do I request a refund?</summary>
             <div class="answer">
               <p>Refunds are handled by Apple. Visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, sign in with the Apple ID used for the purchase, and submit a request. Developers cannot issue refunds directly.</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>Are the in-game prices and financial data real?</summary>
             <div class="answer">
               <p>Fundamentals are real: the universe consists of real public companies, and the six factors come from public SEC EDGAR XBRL filings. Prices are synthetic: price paths are algorithmically generated so crisis scenarios stay controllable and reproducible.</p>
@@ -133,35 +164,38 @@
 
     <!-- 繁體中文 FAQ -->
     <div data-lang-block="zh" hidden>
-      <section class="block">
-        <h2>常見問題</h2>
-        <div class="panel">
-          <details>
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <p class="kicker">常見問題</p>
+          <h2>常見問題</h2>
+        </div>
+        <div class="faq-list">
+          <details class="card faq-item" data-reveal>
             <summary>如何恢復購買？換手機需要再付費嗎？</summary>
             <div class="answer">
               <p>不需要。Guru Arena 是買斷制，沒有內購。只要用當初購買時的 Apple ID 登入 App Store，重新下載即可，不會重複收費。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>存檔在哪裡？會同步到雲端嗎？</summary>
             <div class="answer">
               <p>存檔保存在你的裝置本機，目前不提供跨裝置雲端同步。請注意：<strong>刪除 App 會一併刪除存檔</strong>，重新安裝無法復原。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>遊戲需要聯網嗎？</summary>
             <div class="answer">
               <p>不需要。所有基本面資料都隨 App 內建，完整遊戲流程可離線進行。</p>
               <p>排行榜與成就使用 Apple Game Center。登入 Game Center 時需要網路；未登入時成績會先暫存在本機，之後登入再上報，不影響單人遊玩。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>支援哪些語言與裝置？</summary>
             <div class="answer">
               <p>介面支援 English、繁體中文、日本語。遊戲為 iPhone 設計，需要 iOS 17 或更高版本。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>遇到閃退、卡頓或畫面顯示異常，該提供什麼資訊？</summary>
             <div class="answer">
               <p>請來信附上以下資訊，我們會盡快排查：</p>
@@ -175,13 +209,13 @@
               </ul>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>如何申請退款？</summary>
             <div class="answer">
               <p>退款由 Apple 統一處理。請前往 <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>，用購買時的 Apple ID 登入後申請。開發者無法直接代為退款。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>遊戲裡的行情和財報資料是真的嗎？</summary>
             <div class="answer">
               <p>基本面是真的：標的池為真實上市公司，六項因子取自 SEC EDGAR 公開 XBRL 財報。行情是合成的：價格路徑由演算法生成，讓危機劇本可控、可重現。</p>
@@ -194,35 +228,38 @@
 
     <!-- 日本語 FAQ -->
     <div data-lang-block="ja" hidden>
-      <section class="block">
-        <h2>よくある質問</h2>
-        <div class="panel">
-          <details>
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <p class="kicker">FAQ</p>
+          <h2>よくある質問</h2>
+        </div>
+        <div class="faq-list">
+          <details class="card faq-item" data-reveal>
             <summary>購入を復元するには？機種変更で再度支払う必要はありますか？</summary>
             <div class="answer">
               <p>いいえ。Guru Arena は買い切り型で、追加課金はありません。購入時と同じ Apple ID で App Store にサインインし、再ダウンロードしてください。二重に請求されることはありません。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>セーブデータはどこに保存されますか？クラウド同期はありますか？</summary>
             <div class="answer">
               <p>セーブデータは端末内に保存されます。現時点で端末間のクラウド同期はありません。アプリを削除するとセーブデータも削除され、再インストールしても復元できません。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>インターネット接続は必要ですか？</summary>
             <div class="answer">
               <p>いいえ。ファンダメンタルズはすべてアプリに同梱されており、ゲーム全体をオフラインでプレイできます。</p>
               <p>ランキングと実績は Apple Game Center を使用します。Game Center へのサインインにはネットワークが必要です。オフライン時はスコアが端末内に一時保存され、後で送信されます。シングルプレイには影響しません。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>対応言語と対応端末は？</summary>
             <div class="answer">
               <p>English、繁體中文、日本語。Guru Arena は iPhone 向けで、iOS 17 以降が必要です。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>クラッシュ、動作の重さ、表示の乱れが発生しました。何を伝えればよいですか？</summary>
             <div class="answer">
               <p>以下を添えてメールしてください。</p>
@@ -236,13 +273,13 @@
               </ul>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>返金を申請するには？</summary>
             <div class="answer">
               <p>返金は Apple が処理します。<a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a> にアクセスし、購入時の Apple ID でサインインして申請してください。開発者が直接返金することはできません。</p>
             </div>
           </details>
-          <details>
+          <details class="card faq-item" data-reveal>
             <summary>ゲーム内の価格や財務データは本物ですか？</summary>
             <div class="answer">
               <p>ファンダメンタルズは本物です。銘柄は実在の上場企業で、6つの因子は SEC EDGAR の公開 XBRL 報告書に基づいています。価格は合成データです。危機シナリオを制御可能かつ再現可能にするため、価格パスはアルゴリズムで生成されています。</p>
@@ -256,25 +293,32 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <div>
-        <div>
-          <span data-lang-label="en">Guru Arena</span>
-          <span data-lang-label="zh" hidden>Guru Arena · 股神競技場</span>
-          <span data-lang-label="ja" hidden>Guru Arena · 股神競技場</span>
-        </div>
-        <div class="disclaimer">
-          <span data-lang-label="en">In-game prices are synthetic and for entertainment only. Not investment advice. Fundamentals for real companies are derived from public SEC EDGAR XBRL filings.</span>
-          <span data-lang-label="zh" hidden>遊戲內行情為合成資料，僅供娛樂，不構成投資建議。真實公司基本面取自 SEC EDGAR 公開 XBRL 財報。</span>
-          <span data-lang-label="ja" hidden>ゲーム内の価格は合成データであり、娯楽目的のみです。投資助言ではありません。実在企業のファンダメンタルズはSEC EDGARの公開XBRL報告書に基づいています。</span>
-        </div>
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">
+          <img src="icon.png" alt="">
+          <span>Guru Arena</span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">
+            <span data-lang-label="en">Home</span>
+            <span data-lang-label="zh" hidden>首頁</span>
+            <span data-lang-label="ja" hidden>ホーム</span>
+          </a>
+          <a href="privacy.html">
+            <span data-lang-label="en">Privacy</span>
+            <span data-lang-label="zh" hidden>隱私權政策</span>
+            <span data-lang-label="ja" hidden>プライバシー</span>
+          </a>
+        </nav>
       </div>
-      <nav>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-      </nav>
+      <p class="disclaimer">
+        <span data-lang-label="en">In-game prices are synthetic and for entertainment only. Not investment advice. Fundamentals for real companies are derived from public SEC EDGAR XBRL filings.</span>
+        <span data-lang-label="zh" hidden>遊戲內行情為合成資料，僅供娛樂，不構成投資建議。真實公司基本面取自 SEC EDGAR 公開 XBRL 財報。</span>
+        <span data-lang-label="ja" hidden>ゲーム内の価格は合成データであり、娯楽目的のみです。投資助言ではありません。実在企業のファンダメンタルズはSEC EDGARの公開XBRL報告書に基づいています。</span>
+      </p>
     </div>
   </footer>
 
-  <script src="site.js"></script>
+  <script src="site.js?v=4"></script>
 </body>
 </html>
