@@ -134,16 +134,17 @@ h1 {
   line-height: 1.25;
 }
 .hero p.lede {
-  margin: 18px auto 0;
+  margin: 8px auto 0;
   max-width: 640px;
   color: var(--muted);
-  font-size: 17px;
+  font-size: 15px;
 }
 .hero p.sub {
-  margin: 10px auto 0;
-  color: var(--muted);
-  font-size: 14px;
-  letter-spacing: 0.04em;
+  margin: 16px auto 0;
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
 }
 .badges {
   display: flex;
