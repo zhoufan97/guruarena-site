@@ -585,15 +585,16 @@ html[lang="ja"] .tagline { letter-spacing: 0.01em; }
 .ticker-group { display: flex; align-items: center; }
 .tick {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
-  height: 46px;
-  padding: 0 24px;
+  height: 42px;
+  padding: 0 22px;
   border-right: 1px solid rgba(165, 203, 230, 0.1);
   color: var(--text-body);
   font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
@@ -1150,7 +1151,7 @@ html[lang="ja"] .doc h2 { letter-spacing: 0.01em; }
   .skyline { display: none; }
   .card { padding: 22px 22px; }
   .dark-panel { padding: 26px 24px; }
-  .tick { height: 42px; padding: 0 18px; font-size: 11px; }
+  .tick { height: 38px; padding: 0 18px; font-size: 12px; }
   .page-hero { padding: 48px 0 20px; }
   .page-hero h1 { font-size: clamp(38px, 11vw, 56px); }
   .contact-card { flex-direction: column; align-items: flex-start; padding: 24px; gap: 20px; }
