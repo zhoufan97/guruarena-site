@@ -229,10 +229,14 @@ summary:focus-visible {
 }
 .lang-switch button:hover { color: var(--text); }
 .lang-switch button[aria-pressed="true"] {
-  background: linear-gradient(180deg, var(--gold-bright), var(--gold));
+  background:
+    radial-gradient(120% 100% at 50% -40%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 62%),
+    linear-gradient(180deg, #ffe9a8 0%, var(--gold) 55%, #e0a92c 100%);
   color: #2b1a00;
-  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.28);
-  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 rgba(122, 82, 0, 0.18),
+    0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
 /* ============ Buttons (CrystalFill) ============ */
@@ -262,27 +266,29 @@ summary:focus-visible {
 
 .btn-primary {
   color: #2b1a00;
-  border-color: #a97400;
-  background: linear-gradient(180deg, #ffe9a8 0%, var(--gold) 48%, #e0a92c 100%);
+  border-color: #b77e00;
+  background:
+    radial-gradient(120% 95% at 50% -35%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.35) 38%, rgba(255, 255, 255, 0) 64%),
+    linear-gradient(180deg, #ffe9a8 0%, var(--gold) 52%, #e0a92c 100%);
   box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.72),
-    inset 0 -3px 0 rgba(120, 70, 0, 0.22),
-    0 6px 0 #7a5200,
-    0 14px 26px rgba(0, 0, 0, 0.32);
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -2px 0 rgba(122, 82, 0, 0.18),
+    0 8px 18px rgba(0, 0, 0, 0.22);
 }
 .btn-primary:hover {
+  transform: translateY(-1px);
   box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.8),
-    inset 0 -3px 0 rgba(120, 70, 0, 0.2),
-    0 8px 0 #7a5200,
-    0 18px 30px rgba(0, 0, 0, 0.34);
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -2px 0 rgba(122, 82, 0, 0.16),
+    0 10px 22px rgba(0, 0, 0, 0.26),
+    0 0 0 4px rgba(252, 200, 73, 0.12);
 }
 .btn-primary:active {
+  transform: translateY(0) scale(0.985);
   box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.6),
-    inset 0 -2px 0 rgba(120, 70, 0, 0.25),
-    0 2px 0 #7a5200,
-    0 6px 14px rgba(0, 0, 0, 0.3);
+    inset 0 2px 6px rgba(122, 82, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 4px 10px rgba(0, 0, 0, 0.2);
 }
 .btn-primary[aria-disabled="true"],
 .btn-primary.is-disabled { cursor: default; }
@@ -868,25 +874,48 @@ html[lang="zh-Hant"] .contact-card h2 { letter-spacing: 0.01em; }
 .copy-btn {
   appearance: none;
   padding: 11px 14px;
-  border: 1.5px solid #a97400;
+  border: 1.5px solid #b77e00;
   border-radius: 12px;
-  background: linear-gradient(180deg, var(--gold-bright), var(--gold));
+  background:
+    radial-gradient(120% 95% at 50% -35%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.35) 38%, rgba(255, 255, 255, 0) 64%),
+    linear-gradient(180deg, #ffe9a8 0%, var(--gold) 52%, #e0a92c 100%);
   color: #2b1a00;
   font-family: inherit;
   font-size: 12px;
   font-weight: 800;
   line-height: 1;
   cursor: pointer;
-  box-shadow: 0 3px 0 #7a5200;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -2px 0 rgba(122, 82, 0, 0.18),
+    0 8px 18px rgba(0, 0, 0, 0.22);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.copy-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 0 #7a5200; }
-.copy-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #7a5200; }
+.copy-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -2px 0 rgba(122, 82, 0, 0.16),
+    0 10px 22px rgba(0, 0, 0, 0.26),
+    0 0 0 4px rgba(252, 200, 73, 0.12);
+}
+.copy-btn:active {
+  transform: translateY(0) scale(0.985);
+  box-shadow:
+    inset 0 2px 6px rgba(122, 82, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 4px 10px rgba(0, 0, 0, 0.2);
+}
 .copy-btn.copied {
   border-color: #0e5726;
-  background: linear-gradient(180deg, #c8f7d5, #8ae0a3);
+  background:
+    radial-gradient(120% 95% at 50% -35%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.25) 40%, rgba(255, 255, 255, 0) 64%),
+    linear-gradient(180deg, #c8f7d5, #8ae0a3);
   color: #063318;
-  box-shadow: 0 3px 0 #0e5726;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -2px 0 rgba(6, 51, 24, 0.18),
+    0 8px 18px rgba(0, 0, 0, 0.18);
 }
 
 /* ============ FAQ ============ */
@@ -917,19 +946,20 @@ html[lang="zh-Hant"] .faq-item summary,
 html[lang="ja"] .faq-item summary { letter-spacing: 0.01em; }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::after {
-  content: "+";
-  display: grid;
-  place-items: center;
+  content: "";
   flex: none;
   width: 30px;
   height: 30px;
   border: 1.5px solid rgba(133, 85, 0, 0.35);
   border-radius: 50%;
-  background: var(--gold);
-  color: #2b1a00;
-  font-size: 20px;
-  font-weight: 800;
-  line-height: 1;
+  background-color: var(--gold);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2.5v11M2.5 8h11' stroke='%232b1a00' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 14px 14px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -1px 0 rgba(122, 82, 0, 0.16);
   transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .faq-item[open] summary::after { transform: rotate(45deg); }
