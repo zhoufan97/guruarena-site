@@ -704,18 +704,19 @@ html[lang="ja"] h2 { letter-spacing: 0.01em; line-height: 1.18; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 40px;
-  height: 32px;
-  padding: 0 9px;
+  min-width: 50px;
+  height: 40px;
+  padding: 0 12px;
   border: 1.5px solid rgba(133, 85, 0, 0.28);
-  border-radius: 9px;
+  border-radius: 11px;
   background: rgba(133, 85, 0, 0.09);
   color: var(--gold-deep);
-  font-family: var(--font-mono);
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  font-family: var(--font-rounded);
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
   line-height: 1;
+  font-variant-numeric: tabular-nums;
 }
 .glyph {
   display: grid;
@@ -1025,15 +1026,6 @@ html[lang="ja"] .faq-item summary { letter-spacing: 0.01em; }
 }
 html[lang="zh-Hant"] .doc h2,
 html[lang="ja"] .doc h2 { letter-spacing: 0.01em; }
-.doc h2::before {
-  content: "";
-  display: block;
-  width: 34px;
-  height: 3px;
-  margin-bottom: 10px;
-  border-radius: 3px;
-  background: var(--gold);
-}
 .doc p {
   margin: 0 0 12px;
   color: var(--on-paper-body);
